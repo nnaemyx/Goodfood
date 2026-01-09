@@ -9,7 +9,7 @@ interface RevenueChartProps {
 
 export default function RevenueChart({ data }: RevenueChartProps) {
   return (
-    <div className="px-6">
+    <div className="px-6 pb-6">
       <ResponsiveContainer width="100%" height={200}>
         <BarChart data={data} margin={{ top: 10, right: 0, left: -20, bottom: 0 }} barGap={8}>
           <CartesianGrid strokeDasharray="3 3" stroke="#e2e7e7" vertical={false} />
@@ -36,7 +36,7 @@ export default function RevenueChart({ data }: RevenueChartProps) {
             }}
             iconType="circle"
             iconSize={9}
-            
+            align="left"
             formatter={(value) => (
               <span style={{ color: '#121212', opacity: 0.7, fontSize: '12px' }}>
                 {value === 'current' ? 'Last 6 days' : 'Last Week'}

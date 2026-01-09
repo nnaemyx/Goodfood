@@ -15,7 +15,7 @@ interface OrderTimeChartProps {
 
 export default function OrderTimeChart({ data, activeSlice }: OrderTimeChartProps) {
   return (
-    <div className="relative">
+    <div className="relative px-6 pb-6">
       <ResponsiveContainer width="100%" height={200}>
         <PieChart>
           <Pie

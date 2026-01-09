@@ -10,7 +10,7 @@ interface RatingChartProps {
 
 export default function RatingChart({ metrics }: RatingChartProps) {
   return (
-    <div className="flex items-center justify-center py-4">
+    <div className="flex items-center justify-center px-6 pb-6 py-4">
       <Image 
         src="/images/rating-chart.svg" 
         alt="Rating Chart" 

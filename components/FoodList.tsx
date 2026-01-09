@@ -8,7 +8,7 @@ interface FoodListProps {
 
 export default function FoodList({ items }: FoodListProps) {
   return (
-    <div className="space-y-0">
+    <div className="space-y-0 px-6 pb-6">
       {items.map((item, index) => (
         <div key={item.id}>
           <div className="flex items-center justify-between py-4">

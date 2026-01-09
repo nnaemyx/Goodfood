@@ -23,7 +23,7 @@ export default function StatCard({
   return (
     <div className="bg-white rounded-lg shadow-[0_1px_3px_rgba(0,0,0,0.05)]">
       {/* Header */}
-      <div className="flex items-center justify-between mb-4">
+      <div className="flex items-center justify-between mb-4 px-6 pt-6">
         <h3 className="text-sm font-normal tracking-[0.5px] text-(--color-text-dark)">{title}</h3>
         {showViewReport && (
           <a
@@ -37,7 +37,7 @@ export default function StatCard({
 
       {/* Value and Change */}
       {value !== undefined && (
-        <div className="mb-3">
+        <div className="mb-3 px-6">
           <p className="text-xl font-medium tracking-[0.5px] leading-7 text-(--color-text-dark)">
             {value}
           </p>
@@ -64,22 +64,20 @@ export default function StatCard({
 
       {/* Description */}
       {description && (
-        <p className="text-xs font-normal tracking-[0.5px] opacity-50 text-(--color-text-dark) mb-4">
+        <p className="text-xs font-normal tracking-[0.5px] opacity-50 text-(--color-text-dark) mb-4 px-6">
           {description}
         </p>
       )}
 
       {/* Date Range */}
       {dateRange && (
-        <p className="text-[13px] font-normal tracking-[0.5px] opacity-50 text-(--color-text-dark) mb-6">
+        <p className="text-[13px] font-normal tracking-[0.5px] opacity-50 text-(--color-text-dark) mb-6 px-6">
           {dateRange}
         </p>
       )}
 
       {/* Children (Charts, Lists, etc.) */}
-      <div className="-mx-6">
-        {children}
-      </div>
+      {children}
     </div>
   );
 }

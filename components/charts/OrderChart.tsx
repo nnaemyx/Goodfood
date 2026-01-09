@@ -9,7 +9,7 @@ interface OrderChartProps {
 
 export default function OrderChart({ data }: OrderChartProps) {
   return (
-    <div className="px-6">
+    <div className="px-6 pb-6">
       <ResponsiveContainer width="100%" height={200}>
         <LineChart data={data} margin={{ top: 10, right: 0, left: -20, bottom: 0 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#e2e7e7" vertical={false} />
